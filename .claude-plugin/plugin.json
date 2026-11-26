@@ -8,5 +8,6 @@
   "homepage": "https://spookylab.ai/mcp-and-plugins",
   "repository": "https://github.com/incrediblecrab/spookylab-plugin",
   "privacyPolicyUrl": "https://spookylab.ai/privacy#mcp-server",
-  "license": "MIT"
+  "license": "MIT",
+  "displayName": "spookylab"
 }
