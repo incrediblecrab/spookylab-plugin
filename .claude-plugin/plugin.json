@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Connects Claude to the spookylab.ai MCP server and adds a skill that picks and applies its prompt actions for writing, code, design, research, and agent work.",
   "author": {
-    "name": "incrediblecrab"
+    "name": "Spooky Lab"
   },
   "homepage": "https://spookylab.ai/mcp-and-plugins",
   "repository": "https://github.com/incrediblecrab/spookylab-plugin",
