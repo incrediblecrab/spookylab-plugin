@@ -61,4 +61,4 @@ A tool call sends the server the arguments Claude wrote for it: a search query, 
 
 To cap abuse, the server keeps two counters: requests per IP address, counted one minute at a time, and one daily total of calls from all callers together. Cloudflare, the site's host, processes each request and keeps its standard request logs, such as the IP address.
 
-The [MCP server section of the privacy page](https://spookylab.ai/privacy#mcp-server) is the full statement. The server is free, has no service level, and is rate limited. The [terms page](https://spookylab.ai/terms) says what else can change.
+The [MCP server section of the privacy page](https://spookylab.ai/privacy#mcp-server) is the full statement. The server is free, has no service level, and is rate limited. The [terms page](https://spookylab.ai/privacy#as-is) says what else can change.
