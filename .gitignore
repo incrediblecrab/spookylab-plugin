@@ -1,3 +1,6 @@
+# Built packages (chatgpt/ zips to spookylab-chatgpt.zip)
+*.zip
+
 # Local notes and scratch. The repository root is the plugin folder, so
 # anything committed here ships to everyone who installs the plugin.
 NOTES.md

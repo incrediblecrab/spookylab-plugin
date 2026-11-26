@@ -62,3 +62,13 @@ A tool call sends the server the arguments Claude wrote for it: a search query, 
 To cap abuse, the server keeps two counters: requests per IP address, counted one minute at a time, and one daily total of calls from all callers together. Cloudflare, the site's host, processes each request and keeps its standard request logs, such as the IP address.
 
 The [MCP server section of the privacy page](https://spookylab.ai/privacy#mcp-server) is the full statement. The server is free, has no service level, and is rate limited. The [terms on the same page](https://spookylab.ai/privacy#as-is) say what else can change.
+
+## ChatGPT and Codex
+
+`chatgpt/` is the same connection packaged for OpenAI's plugin directory, in the portable Agent Plugins format: `plugin.json` (the listing, review test cases, and release notes under `extensions.com.openai`), `mcp.json` (the one remote server, `https://spookylab.ai/mcp`, the address `.mcp.json` gives Claude), and `assets/` (the square icon). OpenAI takes it as a ZIP with `plugin.json` at the archive's root:
+
+```bash
+cd chatgpt && zip -r -X ../spookylab-chatgpt.zip plugin.json mcp.json assets
+```
+
+The ZIP is not committed. Upload it at https://platform.openai.com/plugins under a verified developer identity, then add the demo recording and domain verification in the dashboard.

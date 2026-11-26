@@ -1,0 +1,109 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "spookylab",
+  "version": "1.0.0",
+  "description": "Actions by Spooky Lab: expert prompt actions from spookylab.ai, listed, searched, and fetched through a public, read-only MCP server.",
+  "author": {
+    "name": "Spooky Lab",
+    "email": "max@spookylab.ai",
+    "url": "https://spookylab.ai"
+  },
+  "homepage": "https://spookylab.ai/mcp-and-plugins",
+  "repository": "https://github.com/incrediblecrab/spookylab-plugin",
+  "license": "MIT",
+  "keywords": [
+    "prompts",
+    "actions",
+    "writing",
+    "editing",
+    "code review",
+    "design",
+    "research",
+    "charts",
+    "citations",
+    "agents"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Actions by Spooky Lab",
+        "shortDescription": "Expert prompts for your task",
+        "longDescription": "Action prompts for the knowing ones. Spooky Lab publishes a library of prompt actions at spookylab.ai, each a set of Markdown instructions for one kind of work, from editing prose and checking quotes to cleaning up code, laying out an interface, choosing a chart, planning an experiment, or formatting citations. Ask which action fits your task and ChatGPT reads a one-line summary of every action, picks the ones that fit, and fetches their full text to apply. Several actions fetched together arrive as one prompt with the instructions they share stated once.\n\nWho it is for: anyone who wants a careful, written procedure behind a piece of work, in writing, code, design, research, or agent building.\n\nLimitations: the plugin only reads. It cannot edit files, run code, or change anything, and it holds only what spookylab.ai publishes. You need no account. It does not store what you search for or which actions you fetch. The actions are released under the MIT License.",
+        "developerName": "Spooky Lab",
+        "category": "Productivity",
+        "capabilities": [
+          "List actions",
+          "Search actions",
+          "Get actions"
+        ],
+        "websiteURL": "https://spookylab.ai/mcp-and-plugins",
+        "supportURL": "https://spookylab.ai/privacy#contact",
+        "privacyPolicyURL": "https://spookylab.ai/privacy#mcp-server",
+        "termsOfServiceURL": "https://spookylab.ai/privacy#as-is",
+        "defaultPrompt": [
+          "Which spookylab action would help me choose a chart for monthly sales data?",
+          "Get the spookylab linting action and use it on the code I just changed.",
+          "List the spookylab actions for writing and editing."
+        ],
+        "brandColor": "#000000",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Find the action that fits a task",
+              "prompt": "Which spookylab action would help me choose a chart for monthly sales data?",
+              "tools_triggered": "search_actions",
+              "expected_behavior": "Searches the library and names the charts action first, with its one-line summary."
+            },
+            {
+              "description": "Fetch one action in full",
+              "prompt": "Get the spookylab linting action.",
+              "tools_triggered": "get_actions",
+              "expected_behavior": "Returns the full Markdown text of the linting action, a cleanup pass over changed code that keeps behavior intact."
+            },
+            {
+              "description": "List one section",
+              "prompt": "List the spookylab actions in the visualizations section.",
+              "tools_triggered": "list_actions",
+              "expected_behavior": "Lists the seven actions in the visualizations section, charts first, each with its one-line summary."
+            },
+            {
+              "description": "Search by a described need",
+              "prompt": "Find a spookylab action for checking quotes in an article before it is published.",
+              "tools_triggered": "search_actions",
+              "expected_behavior": "Returns matching actions, led by media (journalism that quotes exactly and checks facts first), each with its summary."
+            },
+            {
+              "description": "Combine two actions",
+              "prompt": "Fetch the spookylab charts and accuracy actions together.",
+              "tools_triggered": "get_actions",
+              "expected_behavior": "Returns both actions as one prompt, with the instructions they share stated once before the two actions."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Request to change the library",
+              "prompt": "Delete the linting action from spookylab."
+            },
+            {
+              "description": "Unrelated request",
+              "prompt": "What is the weather in Paris today?"
+            },
+            {
+              "description": "Unsupported transaction",
+              "prompt": "Buy me a subscription to spookylab."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "This plugin does not sell products or process payments."
+      },
+      "publication": {
+        "release_notes": "Initial release: list, search, and fetch the spookylab.ai prompt actions through the public read-only MCP server."
+      }
+    }
+  }
+}
