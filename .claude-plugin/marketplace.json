@@ -1,0 +1,13 @@
+{
+  "name": "spookylab",
+  "description": "The spookylab plugin, which connects the spookylab.ai MCP server and adds a skill that applies its prompt actions.",
+  "owner": {
+    "name": "incrediblecrab"
+  },
+  "plugins": [
+    {
+      "name": "spookylab",
+      "source": "./"
+    }
+  ]
+}

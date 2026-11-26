@@ -1,0 +1,21 @@
+# Local notes and scratch. The repository root is the plugin folder, so
+# anything committed here ships to everyone who installs the plugin.
+NOTES.md
+scratch/
+tmp/
+*.local.*
+
+# Local Claude Code settings for this checkout
+.claude/
+
+# OS files (the Claude plugin directory rejects these inside a plugin folder)
+.DS_Store
+Thumbs.db
+desktop.ini
+__MACOSX/
+
+# Editor files
+.idea/
+.vscode/
+*.swp
+*~
