@@ -72,3 +72,11 @@ cd chatgpt && zip -r -X ../spookylab-chatgpt.zip plugin.json mcp.json assets
 ```
 
 The ZIP is not committed. Upload it at https://platform.openai.com/plugins under a verified developer identity, then add the demo recording and domain verification in the dashboard.
+
+## Gemini CLI
+
+`gemini-extension.json` at the root makes this repository a Gemini CLI extension: the same server (`httpUrl`, Streamable HTTP) and the same skill in `skills/`.
+
+```bash
+gemini extensions install https://github.com/incrediblecrab/spookylab-plugin
+```

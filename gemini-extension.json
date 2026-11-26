@@ -1,0 +1,10 @@
+{
+  "name": "spookylab",
+  "version": "1.0.0",
+  "description": "Actions by Spooky Lab: expert prompt actions for editing, code review, research, and design, listed, searched, and fetched from the public spookylab.ai MCP server.",
+  "mcpServers": {
+    "spookylab": {
+      "httpUrl": "https://spookylab.ai/mcp"
+    }
+  }
+}
