@@ -75,7 +75,7 @@ The ZIP is not committed. Upload it at https://platform.openai.com/plugins under
 
 ## Gemini CLI
 
-`gemini-extension.json` at the root makes this repository a Gemini CLI extension: the same server (`httpUrl`, Streamable HTTP) and the same skill in `skills/`.
+`gemini-extension.json` at the root makes this repository a Gemini CLI extension: the same server (`"type": "http"`, Streamable HTTP) and the same skill in `skills/`.
 
 ```bash
 gemini extensions install https://github.com/incrediblecrab/spookylab-plugin
