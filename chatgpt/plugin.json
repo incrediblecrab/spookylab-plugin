@@ -29,7 +29,7 @@
         "displayName": "Actions by Spooky Lab",
         "shortDescription": "Expert prompts for your task",
         "longDescription": "Action prompts for the knowing ones. Spooky Lab publishes a library of prompt actions at spookylab.ai, each a set of Markdown instructions for one kind of work, from editing prose and checking quotes to cleaning up code, laying out an interface, choosing a chart, planning an experiment, or formatting citations. Ask which action fits your task and ChatGPT reads a one-line summary of every action, picks the ones that fit, and fetches their full text to apply. Several actions fetched together arrive as one prompt with the instructions they share stated once.\n\nWho it is for: anyone who wants a careful, written procedure behind a piece of work, in writing, code, design, research, or agent building.\n\nLimitations: the plugin only reads. It cannot edit files, run code, or change anything, and it holds only what spookylab.ai publishes. You need no account. It does not store what you search for or which actions you fetch. The actions are released under the MIT License.",
-        "developerName": "Spooky Lab",
+        "developerName": "Max Marquardt",
         "category": "Productivity",
         "capabilities": [
           "List actions",
