@@ -1,7 +1,7 @@
 {
   "name": "spookylab",
-  "version": "1.0.0",
-  "description": "Connects Claude to the spookylab.ai MCP server and adds a skill that picks and applies its prompt actions for writing, code, design, research, and agent work.",
+  "version": "1.0.1",
+  "description": "Expert prompt actions from spookylab.ai in Claude. It connects to the public Actions by Spooky Lab MCP server and adds a skill that picks and applies the actions that fit your task.",
   "author": {
     "name": "Spooky Lab"
   },
@@ -9,5 +9,5 @@
   "repository": "https://github.com/incrediblecrab/spookylab-plugin",
   "privacyPolicyUrl": "https://spookylab.ai/privacy#mcp-server",
   "license": "MIT",
-  "displayName": "spookylab"
+  "displayName": "Actions by Spooky Lab"
 }

@@ -1,6 +1,6 @@
 {
   "name": "spookylab",
-  "description": "The spookylab plugin, which connects the spookylab.ai MCP server and adds a skill that applies its prompt actions.",
+  "description": "Actions by Spooky Lab, a plugin that connects Claude to the spookylab.ai MCP server and adds a skill that picks and applies its prompt actions.",
   "owner": {
     "name": "Spooky Lab"
   },
