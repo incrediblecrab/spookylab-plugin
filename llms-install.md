@@ -57,4 +57,4 @@ Two actions are offered as MCP prompts only, and their catalog lines say so. `ge
 
 `.claude-plugin/` and `skills/` package the same server for Claude Code. Cline does not need them.
 
-Setup for other clients is at https://spookylab.ai/mcp-and-plugins. What the server keeps is described at https://spookylab.ai/privacy#mcp-server, and the terms are at https://spookylab.ai/terms.
+Setup for other clients is at https://spookylab.ai/mcp-and-plugins. What the server keeps is described at https://spookylab.ai/privacy#mcp-server, and the terms are at https://spookylab.ai/privacy#as-is.
