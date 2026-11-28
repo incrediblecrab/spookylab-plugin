@@ -44,7 +44,7 @@ The server offers three tools, all read-only:
 | Tool | What it returns |
 | --- | --- |
 | `list_actions` | The whole catalog, one line per action: slug, section, summary, and length in tokens |
-| `search_actions` | Actions whose names, summaries, headings, and section text share words with a query |
+| `search_actions` | Actions whose names, one-line summaries, For LLM lines, headings, and section text share words with a query |
 | `get_actions` | The full text of one to five actions, named by slug |
 
 Each action is also an MCP prompt that you can pick in a client that lists prompts. Two actions, `pen-tests` and `reverse-engineer`, are offered as prompts only, so `get_actions` does not return them.

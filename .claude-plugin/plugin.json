@@ -1,7 +1,7 @@
 {
   "name": "spookylab",
-  "version": "1.0.2",
-  "description": "Expert prompt actions from spookylab.ai in Claude. It connects to the public Actions by Spooky Lab MCP server and adds a skill that picks and applies the actions that fit your task.",
+  "version": "1.0.3",
+  "description": "Reusable Markdown prompt actions for code, design, research, writing, and agent work. It connects to the public Actions by Spooky Lab MCP server at spookylab.ai and adds a skill that picks and applies the actions that fit your task.",
   "author": {
     "name": "Spooky Lab"
   },
