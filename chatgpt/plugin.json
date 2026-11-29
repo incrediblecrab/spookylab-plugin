@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "spookylab",
-  "version": "1.0.1",
-  "description": "Actions by Spooky Lab: reusable Markdown prompt actions for code, design, research, writing, and agent work, listed, searched, and fetched through a public, read-only MCP server.",
+  "version": "1.0.2",
+  "description": "Reusable Markdown prompt actions for code, design, research, writing, and agent work. Actions by Spooky Lab lists, searches, and fetches them through a public, read-only MCP server.",
   "author": {
     "name": "Spooky Lab",
     "email": "max@spookylab.ai",
@@ -28,7 +28,7 @@
       "interface": {
         "displayName": "Actions by Spooky Lab",
         "shortDescription": "Action prompts for the knowing ones.",
-        "longDescription": "Action prompts for the knowing ones. Spooky Lab publishes a library of prompt actions at spookylab.ai, each a set of Markdown instructions for one kind of work, from editing prose and checking quotes to cleaning up code, laying out an interface, choosing a chart, planning an experiment, or formatting citations. Ask which action fits your task and ChatGPT reads a one-line summary of every action, picks the ones that fit, and fetches their full text to apply. Several actions fetched together arrive as one prompt with the instructions they share stated once.\n\nWho it is for: anyone who wants a careful, written procedure behind a piece of work, in writing, code, design, research, or agent building.\n\nLimitations: the plugin only reads. It cannot edit files, run code, or change anything, and it holds only what spookylab.ai publishes. You need no account. It does not store what you search for or which actions you fetch. The actions are released under the MIT License.",
+        "longDescription": "Action prompts for the knowing ones. Spooky Lab publishes a library of prompt actions at spookylab.ai, each a set of Markdown instructions for one kind of work, from editing prose and checking quotes to cleaning up code, laying out an interface, choosing a chart, planning an experiment, or formatting citations. Ask which action fits your task and ChatGPT reads a one-line summary of every action, picks the ones that fit, and fetches their full text to apply. Several actions fetched together arrive as one prompt with the instructions they share stated once.\n\nIt is for anyone who wants a careful, written procedure behind a piece of work, in writing, code, design, research, or agent building.\n\nThe plugin only reads. It cannot edit files, run code, or change anything, and it holds only what spookylab.ai publishes. You need no account. It does not store what you search for or which actions you fetch. The actions are released under the MIT License.",
         "developerName": "Max Marquardt",
         "category": "Productivity",
         "capabilities": [
@@ -102,7 +102,7 @@
         "commerce_description": "This plugin does not sell products or process payments."
       },
       "publication": {
-        "release_notes": "Initial release: list, search, and fetch the spookylab.ai prompt actions through the public read-only MCP server."
+        "release_notes": "This release lists, searches, and fetches the spookylab.ai prompt actions through the public, read-only MCP server, in the wording every listing of Actions by Spooky Lab shares."
       }
     }
   }

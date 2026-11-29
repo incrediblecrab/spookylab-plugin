@@ -1,5 +1,7 @@
 # Actions by Spooky Lab
 
+Action prompts for the knowing ones.
+
 [spookylab.ai](https://spookylab.ai) publishes reusable Markdown prompt files called actions. Each action is a procedure for one kind of work, such as removing the tells of generated prose, cleaning up code after a change, laying out an interface, checking the statistics behind a claim, writing a proof, or formatting citations.
 
 This plugin adds two things to Claude:

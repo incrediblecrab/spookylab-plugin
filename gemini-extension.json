@@ -1,7 +1,7 @@
 {
   "name": "spookylab",
-  "version": "1.0.1",
-  "description": "Actions by Spooky Lab: reusable Markdown prompt actions for code, design, research, writing, and agent work, listed, searched, and fetched from the public spookylab.ai MCP server.",
+  "version": "1.0.2",
+  "description": "Reusable Markdown prompt actions for code, design, research, writing, and agent work. Actions by Spooky Lab lists, searches, and fetches them from the public spookylab.ai MCP server.",
   "mcpServers": {
     "spookylab": {
       "type": "http",
