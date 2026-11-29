@@ -11,6 +11,8 @@ The plugin holds no copy of any action. The actions live on spookylab.ai and rea
 
 The server is public and read-only. It needs no account, sign-in, token, or API key.
 
+See it at work in [a 32-second film](https://youtu.be/UmZkp-UWJUs), where an agent with the reverse-engineer action reads a compiled program and names its hidden save fields.
+
 ## Install in Claude Code
 
 In a Claude Code session, add this repository as a marketplace, then install the plugin from it:
